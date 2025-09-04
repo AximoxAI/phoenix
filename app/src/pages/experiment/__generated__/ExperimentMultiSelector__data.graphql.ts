@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<322e4e683c02e0da64be134eab714bd0>>
+ * @generated SignedSource<<9ba956d31451dcfa9191cf2128d96b2c>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -20,6 +20,7 @@ export type ExperimentMultiSelector__data$data = {
       readonly edges: ReadonlyArray<{
         readonly experiment: {
           readonly createdAt: string;
+          readonly datasetVersionId: string;
           readonly id: string;
           readonly name: string;
           readonly sequenceNumber: number;
@@ -130,6 +131,13 @@ return {
                           "kind": "ScalarField",
                           "name": "createdAt",
                           "storageKey": null
+                        },
+                        {
+                          "alias": null,
+                          "args": null,
+                          "kind": "ScalarField",
+                          "name": "datasetVersionId",
+                          "storageKey": null
                         }
                       ],
                       "storageKey": null
@@ -186,6 +194,6 @@ return {
 };
 })();
 
-(node as any).hash = "d5fa542c1b16d3225eabd1619e55f26b";
+(node as any).hash = "e33df5a43b706fb304987378ba90c129";
 
 export default node;

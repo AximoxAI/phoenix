@@ -1,5 +1,5 @@
 /**
- * @generated SignedSource<<11cef0b6509d395b21da79d2ffd9cf5f>>
+ * @generated SignedSource<<ec4ecf966aaead90c2127568d190856d>>
  * @lightSyntaxTransform
  * @nogrep
  */
@@ -14,6 +14,7 @@ export type experimentCompareLoaderQuery$variables = {
   baseExperimentId: string;
   compareExperimentIds: ReadonlyArray<string>;
   datasetId: string;
+  datasetVersionId: string;
   experimentIds: ReadonlyArray<string>;
   hasBaseExperiment: boolean;
   hasCompareExperiments: boolean;
@@ -48,174 +49,172 @@ v2 = {
 v3 = {
   "defaultValue": null,
   "kind": "LocalArgument",
-  "name": "experimentIds"
+  "name": "datasetVersionId"
 },
 v4 = {
   "defaultValue": null,
   "kind": "LocalArgument",
-  "name": "hasBaseExperiment"
+  "name": "experimentIds"
 },
 v5 = {
   "defaultValue": null,
   "kind": "LocalArgument",
-  "name": "hasCompareExperiments"
+  "name": "hasBaseExperiment"
 },
 v6 = {
   "defaultValue": null,
   "kind": "LocalArgument",
-  "name": "includeGridView"
+  "name": "hasCompareExperiments"
 },
 v7 = {
   "defaultValue": null,
   "kind": "LocalArgument",
-  "name": "includeListView"
+  "name": "includeGridView"
 },
 v8 = {
   "defaultValue": null,
   "kind": "LocalArgument",
-  "name": "includeMetricsView"
+  "name": "includeListView"
 },
 v9 = {
+  "defaultValue": null,
+  "kind": "LocalArgument",
+  "name": "includeMetricsView"
+},
+v10 = {
   "kind": "Variable",
   "name": "datasetId",
   "variableName": "datasetId"
 },
-v10 = {
+v11 = {
   "kind": "Variable",
   "name": "experimentIds",
   "variableName": "experimentIds"
 },
-v11 = [
-  (v9/*: any*/),
-  (v10/*: any*/)
+v12 = [
+  (v10/*: any*/),
+  (v11/*: any*/)
 ],
-v12 = {
+v13 = {
+  "kind": "Variable",
+  "name": "datasetVersionId",
+  "variableName": "datasetVersionId"
+},
+v14 = {
   "kind": "Variable",
   "name": "baseExperimentId",
   "variableName": "baseExperimentId"
 },
-v13 = {
+v15 = {
   "kind": "Variable",
   "name": "compareExperimentIds",
   "variableName": "compareExperimentIds"
 },
-v14 = [
+v16 = [
   {
     "kind": "Variable",
     "name": "id",
     "variableName": "datasetId"
   }
 ],
-v15 = {
+v17 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
   "name": "__typename",
   "storageKey": null
 },
-v16 = {
+v18 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
   "name": "id",
   "storageKey": null
 },
-v17 = {
+v19 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
   "name": "name",
   "storageKey": null
 },
-v18 = {
+v20 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
   "name": "sequenceNumber",
   "storageKey": null
 },
-v19 = [
+v21 = [
   {
     "kind": "Variable",
     "name": "filterIds",
     "variableName": "experimentIds"
   }
 ],
-v20 = [
-  (v12/*: any*/),
-  (v13/*: any*/),
-  {
-    "kind": "Literal",
-    "name": "first",
-    "value": 50
-  }
-],
-v21 = {
-  "alias": null,
-  "args": null,
-  "concreteType": "DatasetExample",
-  "kind": "LinkedField",
-  "name": "example",
-  "plural": false,
-  "selections": [
-    (v16/*: any*/),
-    {
-      "alias": null,
-      "args": null,
-      "concreteType": "DatasetExampleRevision",
-      "kind": "LinkedField",
-      "name": "revision",
-      "plural": false,
-      "selections": [
-        {
-          "alias": null,
-          "args": null,
-          "kind": "ScalarField",
-          "name": "input",
-          "storageKey": null
-        },
-        {
-          "alias": "referenceOutput",
-          "args": null,
-          "kind": "ScalarField",
-          "name": "output",
-          "storageKey": null
-        }
-      ],
-      "storageKey": null
-    }
-  ],
-  "storageKey": null
-},
 v22 = {
-  "alias": null,
-  "args": null,
-  "kind": "ScalarField",
-  "name": "experimentId",
-  "storageKey": null
+  "kind": "Literal",
+  "name": "first",
+  "value": 50
 },
-v23 = {
-  "alias": null,
-  "args": null,
-  "kind": "ScalarField",
-  "name": "output",
-  "storageKey": null
-},
+v23 = [
+  (v13/*: any*/),
+  (v22/*: any*/)
+],
 v24 = {
   "alias": null,
   "args": null,
-  "kind": "ScalarField",
-  "name": "startTime",
+  "concreteType": "DatasetExampleRevision",
+  "kind": "LinkedField",
+  "name": "revision",
+  "plural": false,
+  "selections": [
+    {
+      "alias": null,
+      "args": null,
+      "kind": "ScalarField",
+      "name": "input",
+      "storageKey": null
+    },
+    {
+      "alias": "referenceOutput",
+      "args": null,
+      "kind": "ScalarField",
+      "name": "output",
+      "storageKey": null
+    }
+  ],
   "storageKey": null
 },
 v25 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
-  "name": "endTime",
+  "name": "runCount",
   "storageKey": null
 },
 v26 = {
+  "alias": null,
+  "args": null,
+  "kind": "ScalarField",
+  "name": "output",
+  "storageKey": null
+},
+v27 = {
+  "alias": null,
+  "args": null,
+  "kind": "ScalarField",
+  "name": "startTime",
+  "storageKey": null
+},
+v28 = {
+  "alias": null,
+  "args": null,
+  "kind": "ScalarField",
+  "name": "endTime",
+  "storageKey": null
+},
+v29 = {
   "alias": null,
   "args": null,
   "concreteType": "Trace",
@@ -237,39 +236,39 @@ v26 = {
       "name": "projectId",
       "storageKey": null
     },
-    (v16/*: any*/)
+    (v18/*: any*/)
   ],
   "storageKey": null
 },
-v27 = {
+v30 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
   "name": "tokens",
   "storageKey": null
 },
-v28 = {
+v31 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
   "name": "cost",
   "storageKey": null
 },
-v29 = [
-  (v27/*: any*/),
-  (v28/*: any*/)
+v32 = [
+  (v30/*: any*/),
+  (v31/*: any*/)
 ],
-v30 = {
+v33 = {
   "alias": null,
   "args": null,
   "concreteType": "CostBreakdown",
   "kind": "LinkedField",
   "name": "total",
   "plural": false,
-  "selections": (v29/*: any*/),
+  "selections": (v32/*: any*/),
   "storageKey": null
 },
-v31 = {
+v34 = {
   "alias": null,
   "args": null,
   "concreteType": "SpanCostSummary",
@@ -277,38 +276,29 @@ v31 = {
   "name": "costSummary",
   "plural": false,
   "selections": [
-    (v30/*: any*/)
+    (v33/*: any*/)
   ],
   "storageKey": null
 },
-v32 = {
+v35 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
   "name": "score",
   "storageKey": null
 },
-v33 = {
+v36 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
   "name": "cursor",
   "storageKey": null
 },
-v34 = {
-  "alias": null,
-  "args": null,
-  "concreteType": "ExperimentComparison",
-  "kind": "LinkedField",
-  "name": "node",
-  "plural": false,
-  "selections": [
-    (v15/*: any*/),
-    (v16/*: any*/)
-  ],
-  "storageKey": null
-},
-v35 = {
+v37 = [
+  (v17/*: any*/),
+  (v18/*: any*/)
+],
+v38 = {
   "alias": null,
   "args": null,
   "concreteType": "PageInfo",
@@ -333,21 +323,26 @@ v35 = {
   ],
   "storageKey": null
 },
-v36 = {
+v39 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
   "name": "averageRunLatencyMs",
   "storageKey": null
 },
-v37 = {
+v40 = [
+  (v14/*: any*/),
+  (v15/*: any*/),
+  (v22/*: any*/)
+],
+v41 = {
   "alias": null,
   "args": null,
   "kind": "ScalarField",
   "name": "annotationName",
   "storageKey": null
 },
-v38 = {
+v42 = {
   "alias": null,
   "args": null,
   "concreteType": "ExperimentAnnotationSummary",
@@ -355,7 +350,7 @@ v38 = {
   "name": "annotationSummaries",
   "plural": true,
   "selections": [
-    (v37/*: any*/),
+    (v41/*: any*/),
     {
       "alias": null,
       "args": null,
@@ -366,7 +361,7 @@ v38 = {
   ],
   "storageKey": null
 },
-v39 = [
+v43 = [
   {
     "alias": null,
     "args": null,
@@ -400,7 +395,8 @@ return {
       (v5/*: any*/),
       (v6/*: any*/),
       (v7/*: any*/),
-      (v8/*: any*/)
+      (v8/*: any*/),
+      (v9/*: any*/)
     ],
     "kind": "Fragment",
     "metadata": null,
@@ -408,7 +404,7 @@ return {
     "selections": [
       {
         "args": [
-          (v9/*: any*/),
+          (v10/*: any*/),
           {
             "kind": "Variable",
             "name": "hasBaseExperiment",
@@ -419,7 +415,7 @@ return {
         "name": "ExperimentMultiSelector__data"
       },
       {
-        "args": (v11/*: any*/),
+        "args": (v12/*: any*/),
         "kind": "FragmentSpread",
         "name": "ExperimentComparePage_selectedCompareExperiments"
       },
@@ -430,10 +426,9 @@ return {
         "selections": [
           {
             "args": [
-              (v12/*: any*/),
+              (v10/*: any*/),
               (v13/*: any*/),
-              (v9/*: any*/),
-              (v10/*: any*/)
+              (v11/*: any*/)
             ],
             "kind": "FragmentSpread",
             "name": "ExperimentCompareTable_comparisons"
@@ -447,13 +442,13 @@ return {
         "selections": [
           {
             "args": [
-              (v12/*: any*/)
+              (v14/*: any*/)
             ],
             "kind": "FragmentSpread",
             "name": "ExperimentCompareListPage_comparisons"
           },
           {
-            "args": (v11/*: any*/),
+            "args": (v12/*: any*/),
             "kind": "FragmentSpread",
             "name": "ExperimentCompareListPage_aggregateData"
           }
@@ -466,10 +461,10 @@ return {
         "selections": [
           {
             "args": [
-              (v12/*: any*/),
-              (v13/*: any*/),
-              (v9/*: any*/),
+              (v14/*: any*/),
+              (v15/*: any*/),
               (v10/*: any*/),
+              (v11/*: any*/),
               {
                 "kind": "Variable",
                 "name": "hasCompareExperiments",
@@ -489,32 +484,33 @@ return {
   "operation": {
     "argumentDefinitions": [
       (v2/*: any*/),
+      (v3/*: any*/),
       (v0/*: any*/),
       (v1/*: any*/),
-      (v3/*: any*/),
       (v4/*: any*/),
       (v5/*: any*/),
       (v6/*: any*/),
       (v7/*: any*/),
-      (v8/*: any*/)
+      (v8/*: any*/),
+      (v9/*: any*/)
     ],
     "kind": "Operation",
     "name": "experimentCompareLoaderQuery",
     "selections": [
       {
         "alias": "dataset",
-        "args": (v14/*: any*/),
+        "args": (v16/*: any*/),
         "concreteType": null,
         "kind": "LinkedField",
         "name": "node",
         "plural": false,
         "selections": [
-          (v15/*: any*/),
-          (v16/*: any*/),
+          (v17/*: any*/),
+          (v18/*: any*/),
           {
             "kind": "InlineFragment",
             "selections": [
-              (v17/*: any*/),
+              (v19/*: any*/),
               {
                 "alias": "allExperiments",
                 "args": null,
@@ -539,14 +535,21 @@ return {
                         "name": "node",
                         "plural": false,
                         "selections": [
-                          (v16/*: any*/),
-                          (v17/*: any*/),
                           (v18/*: any*/),
+                          (v19/*: any*/),
+                          (v20/*: any*/),
                           {
                             "alias": null,
                             "args": null,
                             "kind": "ScalarField",
                             "name": "createdAt",
+                            "storageKey": null
+                          },
+                          {
+                            "alias": null,
+                            "args": null,
+                            "kind": "ScalarField",
+                            "name": "datasetVersionId",
                             "storageKey": null
                           }
                         ],
@@ -560,7 +563,7 @@ return {
               },
               {
                 "alias": null,
-                "args": (v19/*: any*/),
+                "args": (v21/*: any*/),
                 "concreteType": "ExperimentConnection",
                 "kind": "LinkedField",
                 "name": "experiments",
@@ -582,9 +585,9 @@ return {
                         "name": "node",
                         "plural": false,
                         "selections": [
-                          (v16/*: any*/),
                           (v18/*: any*/),
-                          (v17/*: any*/)
+                          (v20/*: any*/),
+                          (v19/*: any*/)
                         ],
                         "storageKey": null
                       }
@@ -620,12 +623,12 @@ return {
             "name": "node",
             "plural": false,
             "selections": [
-              (v15/*: any*/),
-              (v16/*: any*/),
+              (v17/*: any*/),
+              (v18/*: any*/),
               {
                 "kind": "InlineFragment",
                 "selections": [
-                  (v17/*: any*/)
+                  (v19/*: any*/)
                 ],
                 "type": "Experiment",
                 "abstractKey": null
@@ -641,109 +644,178 @@ return {
         "passingValue": true,
         "selections": [
           {
-            "alias": null,
-            "args": (v20/*: any*/),
-            "concreteType": "ExperimentComparisonConnection",
+            "alias": "dataset",
+            "args": (v16/*: any*/),
+            "concreteType": null,
             "kind": "LinkedField",
-            "name": "compareExperiments",
+            "name": "node",
             "plural": false,
             "selections": [
               {
-                "alias": null,
-                "args": null,
-                "concreteType": "ExperimentComparisonEdge",
-                "kind": "LinkedField",
-                "name": "edges",
-                "plural": true,
+                "kind": "InlineFragment",
                 "selections": [
                   {
-                    "alias": "comparison",
-                    "args": null,
-                    "concreteType": "ExperimentComparison",
+                    "alias": null,
+                    "args": (v23/*: any*/),
+                    "concreteType": "DatasetExampleConnection",
                     "kind": "LinkedField",
-                    "name": "node",
+                    "name": "examples",
                     "plural": false,
                     "selections": [
-                      (v21/*: any*/),
                       {
                         "alias": null,
                         "args": null,
-                        "concreteType": "RunComparisonItem",
+                        "concreteType": "DatasetExampleEdge",
                         "kind": "LinkedField",
-                        "name": "runComparisonItems",
+                        "name": "edges",
                         "plural": true,
                         "selections": [
-                          (v22/*: any*/),
                           {
-                            "alias": null,
+                            "alias": "example",
                             "args": null,
-                            "concreteType": "ExperimentRun",
+                            "concreteType": "DatasetExample",
                             "kind": "LinkedField",
-                            "name": "runs",
-                            "plural": true,
+                            "name": "node",
+                            "plural": false,
                             "selections": [
-                              (v16/*: any*/),
-                              (v23/*: any*/),
-                              {
-                                "alias": null,
-                                "args": null,
-                                "kind": "ScalarField",
-                                "name": "error",
-                                "storageKey": null
-                              },
+                              (v18/*: any*/),
                               (v24/*: any*/),
-                              (v25/*: any*/),
-                              (v26/*: any*/),
-                              (v31/*: any*/),
                               {
                                 "alias": null,
-                                "args": null,
-                                "concreteType": "ExperimentRunAnnotationConnection",
+                                "args": (v21/*: any*/),
+                                "concreteType": "ExperimentConnection",
                                 "kind": "LinkedField",
-                                "name": "annotations",
+                                "name": "experiments",
                                 "plural": false,
                                 "selections": [
                                   {
                                     "alias": null,
                                     "args": null,
-                                    "concreteType": "ExperimentRunAnnotationEdge",
+                                    "concreteType": "ExperimentEdge",
                                     "kind": "LinkedField",
                                     "name": "edges",
                                     "plural": true,
                                     "selections": [
                                       {
-                                        "alias": "annotation",
+                                        "alias": "experiment",
                                         "args": null,
-                                        "concreteType": "ExperimentRunAnnotation",
+                                        "concreteType": "Experiment",
                                         "kind": "LinkedField",
                                         "name": "node",
                                         "plural": false,
                                         "selections": [
-                                          (v16/*: any*/),
-                                          (v17/*: any*/),
-                                          (v32/*: any*/),
+                                          (v18/*: any*/),
+                                          (v25/*: any*/),
                                           {
                                             "alias": null,
-                                            "args": null,
-                                            "kind": "ScalarField",
-                                            "name": "label",
-                                            "storageKey": null
-                                          },
-                                          {
-                                            "alias": null,
-                                            "args": null,
-                                            "kind": "ScalarField",
-                                            "name": "annotatorKind",
-                                            "storageKey": null
-                                          },
-                                          {
-                                            "alias": null,
-                                            "args": null,
-                                            "kind": "ScalarField",
-                                            "name": "explanation",
-                                            "storageKey": null
-                                          },
-                                          (v26/*: any*/)
+                                            "args": [
+                                              {
+                                                "kind": "Literal",
+                                                "name": "first",
+                                                "value": 5
+                                              }
+                                            ],
+                                            "concreteType": "ExperimentRunConnection",
+                                            "kind": "LinkedField",
+                                            "name": "runs",
+                                            "plural": false,
+                                            "selections": [
+                                              {
+                                                "alias": null,
+                                                "args": null,
+                                                "concreteType": "ExperimentRunEdge",
+                                                "kind": "LinkedField",
+                                                "name": "edges",
+                                                "plural": true,
+                                                "selections": [
+                                                  {
+                                                    "alias": "run",
+                                                    "args": null,
+                                                    "concreteType": "ExperimentRun",
+                                                    "kind": "LinkedField",
+                                                    "name": "node",
+                                                    "plural": false,
+                                                    "selections": [
+                                                      (v18/*: any*/),
+                                                      (v26/*: any*/),
+                                                      {
+                                                        "alias": null,
+                                                        "args": null,
+                                                        "kind": "ScalarField",
+                                                        "name": "error",
+                                                        "storageKey": null
+                                                      },
+                                                      (v27/*: any*/),
+                                                      (v28/*: any*/),
+                                                      (v29/*: any*/),
+                                                      (v34/*: any*/),
+                                                      {
+                                                        "alias": null,
+                                                        "args": null,
+                                                        "concreteType": "ExperimentRunAnnotationConnection",
+                                                        "kind": "LinkedField",
+                                                        "name": "annotations",
+                                                        "plural": false,
+                                                        "selections": [
+                                                          {
+                                                            "alias": null,
+                                                            "args": null,
+                                                            "concreteType": "ExperimentRunAnnotationEdge",
+                                                            "kind": "LinkedField",
+                                                            "name": "edges",
+                                                            "plural": true,
+                                                            "selections": [
+                                                              {
+                                                                "alias": "annotation",
+                                                                "args": null,
+                                                                "concreteType": "ExperimentRunAnnotation",
+                                                                "kind": "LinkedField",
+                                                                "name": "node",
+                                                                "plural": false,
+                                                                "selections": [
+                                                                  (v18/*: any*/),
+                                                                  (v19/*: any*/),
+                                                                  (v35/*: any*/),
+                                                                  {
+                                                                    "alias": null,
+                                                                    "args": null,
+                                                                    "kind": "ScalarField",
+                                                                    "name": "label",
+                                                                    "storageKey": null
+                                                                  },
+                                                                  {
+                                                                    "alias": null,
+                                                                    "args": null,
+                                                                    "kind": "ScalarField",
+                                                                    "name": "annotatorKind",
+                                                                    "storageKey": null
+                                                                  },
+                                                                  {
+                                                                    "alias": null,
+                                                                    "args": null,
+                                                                    "kind": "ScalarField",
+                                                                    "name": "explanation",
+                                                                    "storageKey": null
+                                                                  },
+                                                                  (v29/*: any*/)
+                                                                ],
+                                                                "storageKey": null
+                                                              }
+                                                            ],
+                                                            "storageKey": null
+                                                          }
+                                                        ],
+                                                        "storageKey": null
+                                                      }
+                                                    ],
+                                                    "storageKey": null
+                                                  }
+                                                ],
+                                                "storageKey": null
+                                              }
+                                            ],
+                                            "storageKey": "runs(first:5)"
+                                          }
                                         ],
                                         "storageKey": null
                                       }
@@ -755,50 +827,40 @@ return {
                               }
                             ],
                             "storageKey": null
+                          },
+                          (v36/*: any*/),
+                          {
+                            "alias": null,
+                            "args": null,
+                            "concreteType": "DatasetExample",
+                            "kind": "LinkedField",
+                            "name": "node",
+                            "plural": false,
+                            "selections": (v37/*: any*/),
+                            "storageKey": null
                           }
                         ],
                         "storageKey": null
                       },
-                      (v16/*: any*/)
+                      (v38/*: any*/)
                     ],
                     "storageKey": null
                   },
-                  (v33/*: any*/),
-                  (v34/*: any*/)
-                ],
-                "storageKey": null
-              },
-              (v35/*: any*/)
-            ],
-            "storageKey": null
-          },
-          {
-            "alias": null,
-            "args": (v20/*: any*/),
-            "filters": [
-              "baseExperimentId",
-              "compareExperimentIds",
-              "filterCondition"
-            ],
-            "handle": "connection",
-            "key": "ExperimentCompareTable_compareExperiments",
-            "kind": "LinkedHandle",
-            "name": "compareExperiments"
-          },
-          {
-            "alias": "dataset",
-            "args": (v14/*: any*/),
-            "concreteType": null,
-            "kind": "LinkedField",
-            "name": "node",
-            "plural": false,
-            "selections": [
-              {
-                "kind": "InlineFragment",
-                "selections": [
                   {
                     "alias": null,
-                    "args": (v19/*: any*/),
+                    "args": (v23/*: any*/),
+                    "filters": [
+                      "datasetVersionId",
+                      "filterCondition"
+                    ],
+                    "handle": "connection",
+                    "key": "ExperimentCompareTable_compareExperiments__examples",
+                    "kind": "LinkedHandle",
+                    "name": "examples"
+                  },
+                  {
+                    "alias": null,
+                    "args": (v21/*: any*/),
                     "concreteType": "ExperimentConnection",
                     "kind": "LinkedField",
                     "name": "experiments",
@@ -835,7 +897,7 @@ return {
                                 "name": "project",
                                 "plural": false,
                                 "selections": [
-                                  (v16/*: any*/)
+                                  (v18/*: any*/)
                                 ],
                                 "storageKey": null
                               },
@@ -855,22 +917,16 @@ return {
                                     "name": "total",
                                     "plural": false,
                                     "selections": [
-                                      (v28/*: any*/),
-                                      (v27/*: any*/)
+                                      (v31/*: any*/),
+                                      (v30/*: any*/)
                                     ],
                                     "storageKey": null
                                   }
                                 ],
                                 "storageKey": null
                               },
-                              (v36/*: any*/),
-                              {
-                                "alias": null,
-                                "args": null,
-                                "kind": "ScalarField",
-                                "name": "runCount",
-                                "storageKey": null
-                              }
+                              (v39/*: any*/),
+                              (v25/*: any*/)
                             ],
                             "storageKey": null
                           }
@@ -896,7 +952,7 @@ return {
         "selections": [
           {
             "alias": null,
-            "args": (v20/*: any*/),
+            "args": (v40/*: any*/),
             "concreteType": "ExperimentComparisonConnection",
             "kind": "LinkedField",
             "name": "compareExperiments",
@@ -918,7 +974,19 @@ return {
                     "name": "node",
                     "plural": false,
                     "selections": [
-                      (v21/*: any*/),
+                      {
+                        "alias": null,
+                        "args": null,
+                        "concreteType": "DatasetExample",
+                        "kind": "LinkedField",
+                        "name": "example",
+                        "plural": false,
+                        "selections": [
+                          (v18/*: any*/),
+                          (v24/*: any*/)
+                        ],
+                        "storageKey": null
+                      },
                       {
                         "alias": null,
                         "args": null,
@@ -927,7 +995,13 @@ return {
                         "name": "runComparisonItems",
                         "plural": true,
                         "selections": [
-                          (v22/*: any*/),
+                          {
+                            "alias": null,
+                            "args": null,
+                            "kind": "ScalarField",
+                            "name": "experimentId",
+                            "storageKey": null
+                          },
                           {
                             "alias": null,
                             "args": null,
@@ -936,10 +1010,10 @@ return {
                             "name": "runs",
                             "plural": true,
                             "selections": [
-                              (v23/*: any*/),
-                              (v24/*: any*/),
-                              (v25/*: any*/),
-                              (v31/*: any*/),
+                              (v26/*: any*/),
+                              (v27/*: any*/),
+                              (v28/*: any*/),
+                              (v34/*: any*/),
                               {
                                 "alias": null,
                                 "args": null,
@@ -964,9 +1038,9 @@ return {
                                         "name": "node",
                                         "plural": false,
                                         "selections": [
-                                          (v17/*: any*/),
-                                          (v32/*: any*/),
-                                          (v16/*: any*/)
+                                          (v19/*: any*/),
+                                          (v35/*: any*/),
+                                          (v18/*: any*/)
                                         ],
                                         "storageKey": null
                                       }
@@ -976,29 +1050,38 @@ return {
                                 ],
                                 "storageKey": null
                               },
-                              (v16/*: any*/)
+                              (v18/*: any*/)
                             ],
                             "storageKey": null
                           }
                         ],
                         "storageKey": null
                       },
-                      (v16/*: any*/)
+                      (v18/*: any*/)
                     ],
                     "storageKey": null
                   },
-                  (v33/*: any*/),
-                  (v34/*: any*/)
+                  (v36/*: any*/),
+                  {
+                    "alias": null,
+                    "args": null,
+                    "concreteType": "ExperimentComparison",
+                    "kind": "LinkedField",
+                    "name": "node",
+                    "plural": false,
+                    "selections": (v37/*: any*/),
+                    "storageKey": null
+                  }
                 ],
                 "storageKey": null
               },
-              (v35/*: any*/)
+              (v38/*: any*/)
             ],
             "storageKey": null
           },
           {
             "alias": null,
-            "args": (v20/*: any*/),
+            "args": (v40/*: any*/),
             "filters": [
               "baseExperimentId",
               "compareExperimentIds"
@@ -1010,7 +1093,7 @@ return {
           },
           {
             "alias": "dataset",
-            "args": (v14/*: any*/),
+            "args": (v16/*: any*/),
             "concreteType": null,
             "kind": "LinkedField",
             "name": "node",
@@ -1027,7 +1110,7 @@ return {
                     "name": "experimentAnnotationSummaries",
                     "plural": true,
                     "selections": [
-                      (v37/*: any*/),
+                      (v41/*: any*/),
                       {
                         "alias": null,
                         "args": null,
@@ -1047,7 +1130,7 @@ return {
                   },
                   {
                     "alias": null,
-                    "args": (v19/*: any*/),
+                    "args": (v21/*: any*/),
                     "concreteType": "ExperimentConnection",
                     "kind": "LinkedField",
                     "name": "experiments",
@@ -1069,9 +1152,9 @@ return {
                             "name": "node",
                             "plural": false,
                             "selections": [
-                              (v36/*: any*/),
-                              (v31/*: any*/),
-                              (v38/*: any*/)
+                              (v39/*: any*/),
+                              (v34/*: any*/),
+                              (v42/*: any*/)
                             ],
                             "storageKey": null
                           }
@@ -1097,7 +1180,7 @@ return {
         "selections": [
           {
             "alias": "dataset",
-            "args": (v14/*: any*/),
+            "args": (v16/*: any*/),
             "concreteType": null,
             "kind": "LinkedField",
             "name": "node",
@@ -1108,7 +1191,7 @@ return {
                 "selections": [
                   {
                     "alias": null,
-                    "args": (v19/*: any*/),
+                    "args": (v21/*: any*/),
                     "concreteType": "ExperimentConnection",
                     "kind": "LinkedField",
                     "name": "experiments",
@@ -1130,7 +1213,7 @@ return {
                             "name": "node",
                             "plural": false,
                             "selections": [
-                              (v36/*: any*/),
+                              (v39/*: any*/),
                               {
                                 "alias": null,
                                 "args": null,
@@ -1139,7 +1222,7 @@ return {
                                 "name": "costSummary",
                                 "plural": false,
                                 "selections": [
-                                  (v30/*: any*/),
+                                  (v33/*: any*/),
                                   {
                                     "alias": null,
                                     "args": null,
@@ -1147,7 +1230,7 @@ return {
                                     "kind": "LinkedField",
                                     "name": "prompt",
                                     "plural": false,
-                                    "selections": (v29/*: any*/),
+                                    "selections": (v32/*: any*/),
                                     "storageKey": null
                                   },
                                   {
@@ -1157,13 +1240,13 @@ return {
                                     "kind": "LinkedField",
                                     "name": "completion",
                                     "plural": false,
-                                    "selections": (v29/*: any*/),
+                                    "selections": (v32/*: any*/),
                                     "storageKey": null
                                   }
                                 ],
                                 "storageKey": null
                               },
-                              (v38/*: any*/)
+                              (v42/*: any*/)
                             ],
                             "storageKey": null
                           }
@@ -1188,8 +1271,8 @@ return {
               {
                 "alias": null,
                 "args": [
-                  (v12/*: any*/),
-                  (v13/*: any*/)
+                  (v14/*: any*/),
+                  (v15/*: any*/)
                 ],
                 "concreteType": "ExperimentRunMetricComparisons",
                 "kind": "LinkedField",
@@ -1203,7 +1286,7 @@ return {
                     "kind": "LinkedField",
                     "name": "latency",
                     "plural": false,
-                    "selections": (v39/*: any*/),
+                    "selections": (v43/*: any*/),
                     "storageKey": null
                   },
                   {
@@ -1213,7 +1296,7 @@ return {
                     "kind": "LinkedField",
                     "name": "totalTokenCount",
                     "plural": false,
-                    "selections": (v39/*: any*/),
+                    "selections": (v43/*: any*/),
                     "storageKey": null
                   },
                   {
@@ -1223,7 +1306,7 @@ return {
                     "kind": "LinkedField",
                     "name": "promptTokenCount",
                     "plural": false,
-                    "selections": (v39/*: any*/),
+                    "selections": (v43/*: any*/),
                     "storageKey": null
                   },
                   {
@@ -1233,7 +1316,7 @@ return {
                     "kind": "LinkedField",
                     "name": "completionTokenCount",
                     "plural": false,
-                    "selections": (v39/*: any*/),
+                    "selections": (v43/*: any*/),
                     "storageKey": null
                   },
                   {
@@ -1243,7 +1326,7 @@ return {
                     "kind": "LinkedField",
                     "name": "totalCost",
                     "plural": false,
-                    "selections": (v39/*: any*/),
+                    "selections": (v43/*: any*/),
                     "storageKey": null
                   },
                   {
@@ -1253,7 +1336,7 @@ return {
                     "kind": "LinkedField",
                     "name": "promptCost",
                     "plural": false,
-                    "selections": (v39/*: any*/),
+                    "selections": (v43/*: any*/),
                     "storageKey": null
                   },
                   {
@@ -1263,7 +1346,7 @@ return {
                     "kind": "LinkedField",
                     "name": "completionCost",
                     "plural": false,
-                    "selections": (v39/*: any*/),
+                    "selections": (v43/*: any*/),
                     "storageKey": null
                   }
                 ],
@@ -1276,16 +1359,16 @@ return {
     ]
   },
   "params": {
-    "cacheID": "70d220f83f228249411fab1091b7e7cd",
+    "cacheID": "fb19de5b68758e3f372565023e3ae31c",
     "id": null,
     "metadata": {},
     "name": "experimentCompareLoaderQuery",
     "operationKind": "query",
-    "text": "query experimentCompareLoaderQuery(\n  $datasetId: ID!\n  $baseExperimentId: ID!\n  $compareExperimentIds: [ID!]!\n  $experimentIds: [ID!]!\n  $hasBaseExperiment: Boolean!\n  $hasCompareExperiments: Boolean!\n  $includeGridView: Boolean!\n  $includeListView: Boolean!\n  $includeMetricsView: Boolean!\n) {\n  ...ExperimentMultiSelector__data_4t6es6\n  ...ExperimentComparePage_selectedCompareExperiments_3xL6z4\n  ...ExperimentCompareTable_comparisons_4mFQqw @include(if: $includeGridView)\n  ...ExperimentCompareListPage_comparisons_2zjGQN @include(if: $includeListView)\n  ...ExperimentCompareListPage_aggregateData_3xL6z4 @include(if: $includeListView)\n  ...ExperimentCompareMetricsPage_experiments_4DSN89 @include(if: $includeMetricsView)\n}\n\nfragment ExperimentCompareListPage_aggregateData_3xL6z4 on Query {\n  dataset: node(id: $datasetId) {\n    __typename\n    ... on Dataset {\n      experimentAnnotationSummaries {\n        annotationName\n        minScore\n        maxScore\n      }\n      experiments(filterIds: $experimentIds) {\n        edges {\n          experiment: node {\n            id\n            averageRunLatencyMs\n            costSummary {\n              total {\n                tokens\n                cost\n              }\n            }\n            annotationSummaries {\n              annotationName\n              meanScore\n            }\n          }\n        }\n      }\n    }\n    id\n  }\n}\n\nfragment ExperimentCompareListPage_comparisons_2zjGQN on Query {\n  compareExperiments(first: 50, baseExperimentId: $baseExperimentId, compareExperimentIds: $compareExperimentIds) {\n    edges {\n      comparison: node {\n        example {\n          id\n          revision {\n            input\n            referenceOutput: output\n          }\n        }\n        runComparisonItems {\n          experimentId\n          runs {\n            output\n            startTime\n            endTime\n            costSummary {\n              total {\n                tokens\n                cost\n              }\n            }\n            annotations {\n              edges {\n                annotation: node {\n                  name\n                  score\n                  id\n                }\n              }\n            }\n            id\n          }\n        }\n        id\n      }\n      cursor\n      node {\n        __typename\n        id\n      }\n    }\n    pageInfo {\n      endCursor\n      hasNextPage\n    }\n  }\n}\n\nfragment ExperimentCompareMetricsPage_experiments_4DSN89 on Query {\n  dataset: node(id: $datasetId) {\n    __typename\n    ... on Dataset {\n      experiments(filterIds: $experimentIds) {\n        edges {\n          experiment: node {\n            id\n            averageRunLatencyMs\n            costSummary {\n              total {\n                tokens\n                cost\n              }\n              prompt {\n                tokens\n                cost\n              }\n              completion {\n                tokens\n                cost\n              }\n            }\n            annotationSummaries {\n              annotationName\n              meanScore\n            }\n          }\n        }\n      }\n    }\n    id\n  }\n  experimentRunMetricComparisons(baseExperimentId: $baseExperimentId, compareExperimentIds: $compareExperimentIds) @include(if: $hasCompareExperiments) {\n    latency {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    totalTokenCount {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    promptTokenCount {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    completionTokenCount {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    totalCost {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    promptCost {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    completionCost {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n  }\n}\n\nfragment ExperimentComparePage_selectedCompareExperiments_3xL6z4 on Query {\n  dataset: node(id: $datasetId) {\n    __typename\n    ... on Dataset {\n      experiments(filterIds: $experimentIds) {\n        edges {\n          experiment: node {\n            id\n            sequenceNumber\n            name\n          }\n        }\n      }\n    }\n    id\n  }\n}\n\nfragment ExperimentCompareTable_comparisons_4mFQqw on Query {\n  compareExperiments(first: 50, baseExperimentId: $baseExperimentId, compareExperimentIds: $compareExperimentIds) {\n    edges {\n      comparison: node {\n        example {\n          id\n          revision {\n            input\n            referenceOutput: output\n          }\n        }\n        runComparisonItems {\n          experimentId\n          runs {\n            id\n            output\n            error\n            startTime\n            endTime\n            trace {\n              traceId\n              projectId\n              id\n            }\n            costSummary {\n              total {\n                tokens\n                cost\n              }\n            }\n            annotations {\n              edges {\n                annotation: node {\n                  id\n                  name\n                  score\n                  label\n                  annotatorKind\n                  explanation\n                  trace {\n                    traceId\n                    projectId\n                    id\n                  }\n                }\n              }\n            }\n          }\n        }\n        id\n      }\n      cursor\n      node {\n        __typename\n        id\n      }\n    }\n    pageInfo {\n      endCursor\n      hasNextPage\n    }\n  }\n  dataset: node(id: $datasetId) {\n    __typename\n    id\n    ... on Dataset {\n      experiments(filterIds: $experimentIds) {\n        edges {\n          experiment: node {\n            id\n            name\n            sequenceNumber\n            metadata\n            project {\n              id\n            }\n            costSummary {\n              total {\n                cost\n                tokens\n              }\n            }\n            averageRunLatencyMs\n            runCount\n          }\n        }\n      }\n    }\n  }\n}\n\nfragment ExperimentMultiSelector__data_4t6es6 on Query {\n  dataset: node(id: $datasetId) {\n    __typename\n    id\n    ... on Dataset {\n      id\n      name\n      allExperiments: experiments {\n        edges {\n          experiment: node {\n            id\n            name\n            sequenceNumber\n            createdAt\n          }\n        }\n      }\n    }\n  }\n  baseExperiment: node(id: $baseExperimentId) @include(if: $hasBaseExperiment) {\n    __typename\n    ... on Experiment {\n      id\n      name\n    }\n    id\n  }\n}\n"
+    "text": "query experimentCompareLoaderQuery(\n  $datasetId: ID!\n  $datasetVersionId: ID!\n  $baseExperimentId: ID!\n  $compareExperimentIds: [ID!]!\n  $experimentIds: [ID!]!\n  $hasBaseExperiment: Boolean!\n  $hasCompareExperiments: Boolean!\n  $includeGridView: Boolean!\n  $includeListView: Boolean!\n  $includeMetricsView: Boolean!\n) {\n  ...ExperimentMultiSelector__data_4t6es6\n  ...ExperimentComparePage_selectedCompareExperiments_3xL6z4\n  ...ExperimentCompareTable_comparisons_po5sr @include(if: $includeGridView)\n  ...ExperimentCompareListPage_comparisons_2zjGQN @include(if: $includeListView)\n  ...ExperimentCompareListPage_aggregateData_3xL6z4 @include(if: $includeListView)\n  ...ExperimentCompareMetricsPage_experiments_4DSN89 @include(if: $includeMetricsView)\n}\n\nfragment ExperimentCompareListPage_aggregateData_3xL6z4 on Query {\n  dataset: node(id: $datasetId) {\n    __typename\n    ... on Dataset {\n      experimentAnnotationSummaries {\n        annotationName\n        minScore\n        maxScore\n      }\n      experiments(filterIds: $experimentIds) {\n        edges {\n          experiment: node {\n            id\n            averageRunLatencyMs\n            costSummary {\n              total {\n                tokens\n                cost\n              }\n            }\n            annotationSummaries {\n              annotationName\n              meanScore\n            }\n          }\n        }\n      }\n    }\n    id\n  }\n}\n\nfragment ExperimentCompareListPage_comparisons_2zjGQN on Query {\n  compareExperiments(first: 50, baseExperimentId: $baseExperimentId, compareExperimentIds: $compareExperimentIds) {\n    edges {\n      comparison: node {\n        example {\n          id\n          revision {\n            input\n            referenceOutput: output\n          }\n        }\n        runComparisonItems {\n          experimentId\n          runs {\n            output\n            startTime\n            endTime\n            costSummary {\n              total {\n                tokens\n                cost\n              }\n            }\n            annotations {\n              edges {\n                annotation: node {\n                  name\n                  score\n                  id\n                }\n              }\n            }\n            id\n          }\n        }\n        id\n      }\n      cursor\n      node {\n        __typename\n        id\n      }\n    }\n    pageInfo {\n      endCursor\n      hasNextPage\n    }\n  }\n}\n\nfragment ExperimentCompareMetricsPage_experiments_4DSN89 on Query {\n  dataset: node(id: $datasetId) {\n    __typename\n    ... on Dataset {\n      experiments(filterIds: $experimentIds) {\n        edges {\n          experiment: node {\n            id\n            averageRunLatencyMs\n            costSummary {\n              total {\n                tokens\n                cost\n              }\n              prompt {\n                tokens\n                cost\n              }\n              completion {\n                tokens\n                cost\n              }\n            }\n            annotationSummaries {\n              annotationName\n              meanScore\n            }\n          }\n        }\n      }\n    }\n    id\n  }\n  experimentRunMetricComparisons(baseExperimentId: $baseExperimentId, compareExperimentIds: $compareExperimentIds) @include(if: $hasCompareExperiments) {\n    latency {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    totalTokenCount {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    promptTokenCount {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    completionTokenCount {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    totalCost {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    promptCost {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n    completionCost {\n      numRunsImproved\n      numRunsRegressed\n      numRunsEqual\n    }\n  }\n}\n\nfragment ExperimentComparePage_selectedCompareExperiments_3xL6z4 on Query {\n  dataset: node(id: $datasetId) {\n    __typename\n    ... on Dataset {\n      experiments(filterIds: $experimentIds) {\n        edges {\n          experiment: node {\n            id\n            sequenceNumber\n            name\n          }\n        }\n      }\n    }\n    id\n  }\n}\n\nfragment ExperimentCompareTable_comparisons_po5sr on Query {\n  dataset: node(id: $datasetId) {\n    __typename\n    id\n    ... on Dataset {\n      examples(first: 50, datasetVersionId: $datasetVersionId) {\n        edges {\n          example: node {\n            id\n            revision {\n              input\n              referenceOutput: output\n            }\n            experiments(filterIds: $experimentIds) {\n              edges {\n                experiment: node {\n                  id\n                  runCount\n                  runs(first: 5) {\n                    edges {\n                      run: node {\n                        id\n                        output\n                        error\n                        startTime\n                        endTime\n                        trace {\n                          traceId\n                          projectId\n                          id\n                        }\n                        costSummary {\n                          total {\n                            tokens\n                            cost\n                          }\n                        }\n                        annotations {\n                          edges {\n                            annotation: node {\n                              id\n                              name\n                              score\n                              label\n                              annotatorKind\n                              explanation\n                              trace {\n                                traceId\n                                projectId\n                                id\n                              }\n                            }\n                          }\n                        }\n                      }\n                    }\n                  }\n                }\n              }\n            }\n          }\n          cursor\n          node {\n            __typename\n            id\n          }\n        }\n        pageInfo {\n          endCursor\n          hasNextPage\n        }\n      }\n      experiments(filterIds: $experimentIds) {\n        edges {\n          experiment: node {\n            id\n            name\n            sequenceNumber\n            metadata\n            project {\n              id\n            }\n            costSummary {\n              total {\n                cost\n                tokens\n              }\n            }\n            averageRunLatencyMs\n            runCount\n          }\n        }\n      }\n    }\n  }\n}\n\nfragment ExperimentMultiSelector__data_4t6es6 on Query {\n  dataset: node(id: $datasetId) {\n    __typename\n    id\n    ... on Dataset {\n      id\n      name\n      allExperiments: experiments {\n        edges {\n          experiment: node {\n            id\n            name\n            sequenceNumber\n            createdAt\n            datasetVersionId\n          }\n        }\n      }\n    }\n  }\n  baseExperiment: node(id: $baseExperimentId) @include(if: $hasBaseExperiment) {\n    __typename\n    ... on Experiment {\n      id\n      name\n    }\n    id\n  }\n}\n"
   }
 };
 })();
 
-(node as any).hash = "16dc71ef1b1cfa0448710bc89999810c";
+(node as any).hash = "ccdc03f4fbb8578633be123249dfb4f9";
 
 export default node;
